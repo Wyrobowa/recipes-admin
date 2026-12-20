@@ -8,6 +8,10 @@ updates:
       - dependency-type: 'all'
     open-pull-requests-limit: 10
     groups:
+      security:
+        applies-to: 'security-updates'
+        patterns:
+          - '*'
       dependencies:
         patterns:
           - '*'
